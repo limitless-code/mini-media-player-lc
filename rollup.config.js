@@ -34,7 +34,7 @@ export default [
   {
     input: 'src/main.ts',
     output: {
-      file: './dist/mini-media-player-bundle.js',
+      file: dev ? './dist/mini-media-player-bundle.js' : './mini-media-player-bundle.js',
       format: 'es',
       inlineDynamicImports: true,
     },
